@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+
+main {
+    padding: 30px;
+} 
+
+.panel {
+    height: 50vh;
+    border: 2px solid gray;
+    border-radius: 7px; 
+    padding: 15px;
+} 
+
+section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+} 
+
+.juego {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+} 
+
+.juego img {
+    width: 100%;
+    height: 100%;
+}  
+
+.jugador {
+    display: flex;
+    justify-content: space-between;  /*Espacio adecuado */
+    margin-bottom: 30px;
+} 
+
+.jugador p {
+    font-size: 2rem;
+    font-family: cursive;
+}   
+
+#formulario button {
+    background-color: white;
+    border-radius: 10px;
+    width: 15%;
+    padding: 5px;
+    margin: 10px;
+    border: 1px solid black;
+    color: black;
+} 
+
+#formulario {
+    border: 1px solid gray;
+    padding: 15px;
+    margin: 10px;
+    width: 90%;
+    display: flex;
+    align-items: flex-start;
+}
+
+#formulario button:hover{
+    background-color: red;
+    color: white;
+    border: 1px solid red;
+    translate: calc(-3px);
+}
+
+.datos-formulario{
+    width: 65%;
+} 
+
+.boton {
+    text-align: center;
+    margin-top: -25px;
+} 
+
+.button {
+    width: 10%;
+    background: white;
+    border-radius: 15px;
+} 
+ 
+.button:hover {
+    background: black;
+    color: white;
+} 
+
+.button2 {
+    width: 10%;
+    background: white;
+    border-radius: 15px;
+} 
+ 
+.button2:hover {
+    background: black;
+    color: white;
+} 
+
+.button3 {
+    width: 10%;
+    background: white;
+    border-radius: 15px;
+} 
+ 
+.button3:hover {
+    background: black;
+    color: white;
+} 
+
+#img1 {
+    width: 106%; 
+    height: 210px;
+    object-fit: contain;
+}   
+
+#img2 {
+    width: 106%;
+    height: 210px;
+    object-fit: contain;
+}  
+
+#resultado {
+    width: 35%;
+    padding: 10px;
+    border-radius: 100px;
+    display: none;
+    transform: translateX(-540px);
+}    
+
+.lado-izq {
+    width: 100%;
+}
+
+.opciones {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    transform: translateX(-100px);
+} 
+
+#ganador {
+    color: blue;
+    font-weight: bold;
+}  
+
+.texto-ganador {
+    color: blue;
+    font-weight: bold;
+} 
